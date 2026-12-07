@@ -38,6 +38,8 @@ A 51-tap, single-rate FIR bandpass filter designed in MATLAB and implemented usi
 
 ## Simulation waveform
 
+The waveform below shows the behavioral simulation results in Vivado. It illustrates the input data transfer through the `din_valid` and `din_ready` handshake signals, along with the corresponding filtered output samples indicated by `dout_valid` and `dout_data`. The waveform provides a visual representation of the FIR filter's operation during simulation.
+
 ![Vivado simulation waveform](images/simulation_waveform.png)
 
 ## Notes
