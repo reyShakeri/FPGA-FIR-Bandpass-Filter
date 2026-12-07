@@ -1,0 +1,27 @@
+# Vivado generated files
+Vivado/.Xil/
+Vivado/*.cache/
+Vivado/*.runs/
+Vivado/*.sim/
+Vivado/*.hw/
+Vivado/*.ip_user_files/
+Vivado/xsim.dir/
+Vivado/*.jou
+Vivado/*.log
+Vivado/*.str
+Vivado/*.wdb
+Vivado/vivado_*.backup.*
+
+# Keep the FIR Compiler IP configuration, but ignore generated IP products
+Vivado/FIR.srcs/sources_1/ip/fir_compiler_0/*
+!Vivado/FIR.srcs/sources_1/ip/fir_compiler_0/fir_compiler_0.xci
+
+# MATLAB autosaves and temporary files
+*.asv
+*.m~
+
+# General temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
